@@ -43,4 +43,15 @@ Each of these guides are meant to help get you started in the right direction.
 
     [:point_right: &nbsp; __Learn more__](process-vcs)
 
+
+-   :octicons-key-16:{ .lg .middle } &nbsp; [__Keycloak SSO Testing__](keycloak-sso-testing)
+
+    ---
+
+    Test your __Keycloak__ SSO integration with __ThoughtSpot__ using bearer token
+    authentication in CS Tools
+
+    [:point_right: &nbsp; __Learn more__](keycloak-sso-testing)
+
+
 </div>
